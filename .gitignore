@@ -1,0 +1,8 @@
+node_modules
+dist
+coverage
+tests/parity/cache
+tests/parity/.solc-cache
+tests/parity/.repos
+tests/parity/artifacts
+.env

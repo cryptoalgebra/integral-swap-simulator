@@ -1,0 +1,27 @@
+{
+  "repos": {
+    "algebra": {
+      "url": "https://github.com/cryptoalgebra/Algebra.git",
+      "env": "ALGEBRA_REPO"
+    },
+    "plugins": {
+      "url": "https://github.com/cryptoalgebra/plugins-monorepo.git",
+      "env": "PLUGINS_REPO"
+    }
+  },
+  "pins": {
+    "algebra": {
+      "integral-v1.0": "839ceaa768f987cd5d97c6d3312f8442035f96c4",
+      "integral-v1.1": "3eae63f432a889fca5b000e9bd61078c6f923995",
+      "integral-v1.2": "fbf2c949b67c43d797fa1735e49fe5558d5581c2",
+      "integral-v1.2.1": "713c12938dfd835f9809e86bc156968d8f25f38a",
+      "integral-v1.2.2": "62f01348af24b96d7d16f6b56fbaa61e512ba1c5",
+      "integral-v1.2.3": "1ff43e11407872f7c09b001cdeee1a59d2c334ec",
+      "integral-v1.3": "ed468be3fffe2823b55601cca2e2d520d3e0607a"
+    },
+    "plugins": {
+      "1.2.3-master": "71d8661278cf754fb22aca357f1917909d497b80",
+      "1.3-base": "11da781045af9957a65af519e42c22fa7273e382"
+    }
+  }
+}

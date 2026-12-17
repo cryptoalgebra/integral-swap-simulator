@@ -1,0 +1,19 @@
+{
+  "name": "smoke",
+  "private": true,
+  "description": "Smoke tests against live Algebra Integral pools. Needs an RPC, see test/live.test.ts.",
+  "scripts": {
+    "test": "vitest run",
+    "simulator": "node scripts/update-simulator.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@cryptoalgebra/integral-quoter": "workspace:^",
+    "@cryptoalgebra/integral-quoter-plugins": "workspace:^",
+    "@cryptoalgebra/integral-quoter-state": "workspace:^",
+    "@types/node": "^22.18.0",
+    "typescript": "^5.9.3",
+    "viem": "^2.38.0",
+    "vitest": "^3.2.4"
+  }
+}

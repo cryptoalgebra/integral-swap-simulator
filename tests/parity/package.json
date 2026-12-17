@@ -1,0 +1,29 @@
+{
+  "name": "parity",
+  "private": true,
+  "description": "Differential tests of the TS swap math against the compiled Algebra Integral contracts",
+  "scripts": {
+    "artifacts": "tsx scripts/build-artifacts.ts",
+    "test": "hardhat test"
+  },
+  "devDependencies": {
+    "@cryptoalgebra/alm-vault": "1.2.2",
+    "@cryptoalgebra/integral-quoter": "workspace:^",
+    "@cryptoalgebra/integral-quoter-plugins": "workspace:^",
+    "@cryptoalgebra/integral-quoter-state": "workspace:^",
+    "@nomicfoundation/hardhat-ethers": "^3.1.0",
+    "@types/chai": "^4.3.20",
+    "@types/mocha": "^10.0.10",
+    "@types/node": "^22.18.0",
+    "chai": "^4.5.0",
+    "ethers": "^6.15.0",
+    "hardhat": "^2.26.3",
+    "oz-up-v4": "npm:@openzeppelin/contracts-upgradeable@4.9.3",
+    "oz-v4": "npm:@openzeppelin/contracts@4.9.3",
+    "oz-v5": "npm:@openzeppelin/contracts@5.4.0",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.3",
+    "viem": "^2.38.0"
+  }
+}

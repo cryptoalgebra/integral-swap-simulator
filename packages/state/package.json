@@ -1,0 +1,39 @@
+{
+  "name": "@cryptoalgebra/integral-quoter-state",
+  "version": "0.2.0",
+  "description": "Loads Algebra Integral pool state for @cryptoalgebra/integral-quoter",
+  "license": "GPL-2.0-or-later",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsup src/index.ts --format esm,cjs --dts --clean",
+    "test": "vitest run --passWithNoTests",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@cryptoalgebra/integral-quoter": "workspace:^",
+    "@cryptoalgebra/integral-quoter-plugins": "workspace:^"
+  },
+  "peerDependencies": {
+    "viem": "^2.21.0"
+  },
+  "devDependencies": {
+    "tsup": "^8.5.0",
+    "typescript": "^5.9.3",
+    "viem": "^2.38.0",
+    "vitest": "^3.2.4"
+  }
+}

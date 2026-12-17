@@ -1,0 +1,17 @@
+{
+  "name": "integral-quoter-root",
+  "private": true,
+  "packageManager": "pnpm@10.34.6",
+  "scripts": {
+    "build": "pnpm -r --filter ./packages/* build",
+    "test": "pnpm -r --filter ./packages/* test",
+    "typecheck": "pnpm -r typecheck",
+    "parity:artifacts": "pnpm --filter parity artifacts",
+    "parity": "pnpm --filter parity test",
+    "survey:plugins": "node packages/state/scripts/survey-plugins.mjs",
+    "smoke": "pnpm --filter smoke test"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}

@@ -1,0 +1,220 @@
+{
+  "implementations": {
+    "0x0453cf253814b2709a03e758501aec8d324e458ed17a51ae41c4c532c85601e7": {
+      "quoteModel": {
+        "kind": "oracle-security"
+      },
+      "verifiedCoreVersions": [
+        "1.2.1"
+      ]
+    },
+    "0x0f6f9bd67c49ab26375243be3485ab12145cb743320adc370f28d854200de18c": {
+      "quoteModel": {
+        "kind": "thena",
+        "note": "When discounts are active, pass the swap transaction origin and load its feeDiscount at the snapshot block."
+      },
+      "verifiedCoreVersions": [
+        "1.2"
+      ],
+      "poolIndependentCodeHash": "0x9e924327ebef1c4f7c7dc8b4de90e0aebcbc7dac065d319d3ecae8e149bb3c8f"
+    },
+    "0x132423cedb22807ec61b728465d65a4930628af1135b273bc3a24c7cab733473": {
+      "quoteModel": {
+        "kind": "base-plugin-v1"
+      },
+      "verifiedCoreVersions": [
+        "1.0"
+      ]
+    },
+    "0x27f7b5df2bb41f8dd5cd12213c1609f1d8d5cbabe41c2ceb1002919fd946a131": {
+      "quoteModel": {
+        "kind": "base-plugin-v2"
+      },
+      "verifiedCoreVersions": [
+        "1.2.1"
+      ]
+    },
+    "0x29cbb119636733a6a070eea2f21c849dea9c566516c4bfa212f0124e5c5a5aca": {
+      "quoteModel": {
+        "kind": "default",
+        "note": "Verified for swaps outside the MEVX router path."
+      },
+      "verifiedCoreVersions": [
+        "1.2.2"
+      ],
+      "mevx": true
+    },
+    "0x2e2e9b66b5d84dfedb55067149df36bdf0d9cc66db0e5ed3ac0e20eed5328832": {
+      "quoteModel": {
+        "kind": "default",
+        "note": "Verified for swaps outside the MEVX router path."
+      },
+      "verifiedCoreVersions": [
+        "1.2.1"
+      ],
+      "mevx": true
+    },
+    "0x2e5d252b9a1f28268f0d44306bd48b54e1d5e05c22315a5019b52927762b3482": {
+      "quoteModel": {
+        "kind": "base-plugin-v1"
+      },
+      "verifiedCoreVersions": [
+        "1.0"
+      ],
+      "poolIndependentCodeHash": "0xa437b27504744204cc9a3f255a696608b7668f938b96e609f5c6a40d4c36fc5f"
+    },
+    "0x3cae05e3b8f51f3ffb6d135e9fd5610d72d9c8bc298e232236dbfd8bb964469d": {
+      "quoteModel": {
+        "kind": "default"
+      },
+      "verifiedCoreVersions": [
+        "1.2.2"
+      ],
+      "poolIndependentCodeHash": "0xf28b99da69c68ee6b087e26be3b5206f308a6def595056e554ba7434bc27108c"
+    },
+    "0x48d1711638ea0f68377beff2a55a4b82a5c5252ce21c2f2db41edf38d8d5f64d": {
+      "quoteModel": {
+        "kind": "default",
+        "note": "Adaptive fee and volatility oracle. Verified on four direct KittenSwap pools on HyperEVM."
+      },
+      "verifiedCoreVersions": [
+        "1.2.2"
+      ],
+      "poolIndependentCodeHash": "0xec7b4373167546c7fdff0310410d739a00b90d78652ffec30598f93eaa6de970"
+    },
+    "0x4b0c90460945f6d2a42a6d74cf11beb85c66c1d26fcb551a2a4e9cac80bdf081": {
+      "quoteModel": {
+        "kind": "base-plugin-v1"
+      },
+      "verifiedCoreVersions": [
+        "1.1"
+      ]
+    },
+    "0x51aab6d45348f1b652884dcf8e4eaf06c54de68760f64f8487c5d670fc3488e4": {
+      "quoteModel": {
+        "kind": "default",
+        "note": "Verified for swaps outside the MEVX router path."
+      },
+      "verifiedCoreVersions": [
+        "1.2.1"
+      ],
+      "mevx": true
+    },
+    "0x6e59cf2ff376e1522e7314d3aa04855d11fd77697bfe2b02d42f2d97763508bc": {
+      "quoteModel": {
+        "kind": "default",
+        "note": "Matched at Flare block 76904356 on both pools with the MEV-protection fee disabled and an ordinary swap caller."
+      },
+      "verifiedCoreVersions": [
+        "1.2.2"
+      ],
+      "mevx": true
+    },
+    "0x78b8aeec90d44fbf009f9eeb46c87a0b5adce165304048ddfd999c21cfef36b9": {
+      "quoteModel": {
+        "kind": "default"
+      },
+      "verifiedCoreVersions": [
+        "1.2"
+      ]
+    },
+    "0x79b7079d16c869d18b323d9de4369eff6689ca227f6fe15cfe5efc314ec93a4e": {
+      "quoteModel": {
+        "kind": "default"
+      },
+      "verifiedCoreVersions": [
+        "1.2.2"
+      ]
+    },
+    "0x7ed3848148a2fd333233b424afeec9c6310443f7114177f0a5b5edbcb97ff1a0": {
+      "quoteModel": {
+        "kind": "default"
+      },
+      "verifiedCoreVersions": [
+        "1.2.3"
+      ]
+    },
+    "0x7f107baa03055f391151beeb260e60068af3990bfd695d10121fc572453cd1c7": {
+      "quoteModel": {
+        "kind": "default"
+      },
+      "verifiedCoreVersions": [
+        "1.2"
+      ]
+    },
+    "0xa03024a176b68ef5e6bdc598ee4f25d2949fba664396c23c30553b88819ebf2c": {
+      "quoteModel": {
+        "kind": "hydrex",
+        "note": "All four adaptive and sliding fee switch combinations matched with storage overrides at Base block 70742736."
+      },
+      "verifiedCoreVersions": [
+        "1.2.1"
+      ],
+      "poolIndependentCodeHash": "0xb1c0b76ef71b6215462b98d62d10880c3b48628d8ca0123af485f7097a6f5bd6"
+    },
+    "0xb1651e308a215a8fa87895e89e0232f16a0899b8abf5e3ff179255a11199162c": {
+      "quoteModel": {
+        "kind": "default"
+      },
+      "verifiedCoreVersions": [
+        "1.2.2"
+      ],
+      "poolIndependentCodeHash": "0x0293d9e21cf4676b010f08d9a1a9d8ca5ed6fccd585d39a87eeb0f49099d364b"
+    },
+    "0xb63e6bfd2760ae628f438c67db676652a971e3ea313e3289f88d41307fc69b1a": {
+      "quoteModel": {
+        "kind": "adaptive-stored-fee"
+      },
+      "verifiedCoreVersions": [
+        "1.2"
+      ]
+    },
+    "0xbb1ee60582e3ea925bf9d088cb23a94a33f02855068877469bda078145c07aae": {
+      "quoteModel": {
+        "kind": "default"
+      },
+      "verifiedCoreVersions": [
+        "1.2.1"
+      ],
+      "poolIndependentCodeHash": "0x2ef109c1c783f9d31868120cd5a5d625a9b9825e92348c494c0a91b99de23499"
+    },
+    "0xbf6dc773aef2d6d9e93dda90fafa46cda4ae0cc1b4e960aedc3e5e2aa0ccb40e": {
+      "quoteModel": {
+        "kind": "nami",
+        "note": "Ordinary swaps with the built-in fee curve or the verified NyseFeeSource. MEVX-specific execution paths are excluded."
+      },
+      "verifiedCoreVersions": [
+        "1.2.3"
+      ],
+      "mevx": true
+    },
+    "0xd14e887063763744a429bad18466779054a4b3150c0ef45c2c9b2dccb2724a5c": {
+      "quoteModel": {
+        "kind": "adaptive-stored-fee"
+      },
+      "verifiedCoreVersions": [
+        "1.0"
+      ],
+      "poolIndependentCodeHash": "0x3d3f4aa5865ff37b9da75bc6edd38dc9eeb13b5f4c590e486f56929f2443ba94"
+    },
+    "0xeb756ee444f0356c1ea5509f97e721ec8bc05007e48ca09fc322bc685349bff3": {
+      "quoteModel": {
+        "kind": "default"
+      },
+      "verifiedCoreVersions": [
+        "1.2.2"
+      ],
+      "poolIndependentCodeHash": "0x1c583d9957b68d659654a3e2fc28310877111a180006934e2314eabd487b7461"
+    },
+    "0xfd82bf1fef0da684b2071fb7af170f37a8387d9194d1ca10bd58d188d0d0b4a5": {
+      "quoteModel": {
+        "kind": "adaptive-sliding",
+        "note": "Matched at block 532320345, including next-block quotes. A run at block 532319681 had five next-block mismatches with an unconfirmed cause."
+      },
+      "verifiedCoreVersions": [
+        "1.2.1"
+      ],
+      "poolIndependentCodeHash": "0x701a99f8328ab09423eed3d9d67a368ff9818aab50d500f5d60c2d4ea54c6139"
+    }
+  }
+}

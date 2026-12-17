@@ -1,0 +1,956 @@
+[
+  {
+    "name": "QuickSwap V3",
+    "network": "Polygon",
+    "algebraVersion": "1.0",
+    "initCodeHash": "0x6ec6c9c8091d160c0aa74b2b14ba9c1717e95093bd3ac085cee99a49aab294a4",
+    "deployedAt": "2022-09-02T20:28:13Z",
+    "addresses": {
+      "poolDeployer": "0x2D98E2FA9da15aa6dC9581AB097Ced7af697CB92",
+      "factory": "0x411b0fAcC3489691f28ad58c47006AF5E3Ab3A28",
+      "swapRouter": "0xf5b509bB0909a69B1c207E495f687a596C168E12",
+      "quoter": "0xa15F0D7377B2A0C0c10db057f641beD21028FC89",
+      "quoterV2": null,
+      "customPoolDeployers": null
+    },
+    "defaultPluginModules": [
+      "Dynamic Fee",
+      "TWAP Oracle",
+      "Farming",
+      "Safety Switch"
+    ],
+    "subgraph": "https://gateway.thegraph.com/api/<API_KEY>/subgraphs/id/5S9WTZnYyb9LDbqJzye9E8EpVjHdWCxS9FBoQg5K12Sr"
+  },
+  {
+    "name": "ZyberSwap",
+    "network": "Arbitrum",
+    "algebraVersion": "1.0",
+    "initCodeHash": "0x6ec6c9c8091d160c0aa74b2b14ba9c1717e95093bd3ac085cee99a49aab294a4",
+    "deployedAt": "2023-02-20T09:32:28Z",
+    "addresses": {
+      "poolDeployer": "0x24E85F5F94C6017d2d87b434394e87df4e4D56E3",
+      "factory": "0x9C2ABD632771b433E5E7507BcaA41cA3b25D8544",
+      "swapRouter": "0xFa58b8024B49836772180f2Df902f231ba712F72",
+      "quoter": "0xAeD211346Fa2E6A5063b4f273BCf7DDbD0368d62",
+      "quoterV2": null,
+      "customPoolDeployers": null
+    },
+    "defaultPluginModules": [
+      "Dynamic Fee",
+      "TWAP Oracle",
+      "Farming",
+      "Safety Switch"
+    ],
+    "subgraph": "https://gateway.thegraph.com/api/<API_KEY>/subgraphs/id/7ZP9MeeuXno2y9pWR5LzA96UtYuZYWTA4WYZDZR7ghbN"
+  },
+  {
+    "name": "Thena",
+    "network": "BSC",
+    "algebraVersion": "1.0",
+    "initCodeHash": "0xd61302e7691f3169f5ebeca3a0a4ab8f7f998c01e55ec944e62cfb1109fd2736",
+    "deployedAt": "2023-02-27T12:31:51Z",
+    "addresses": {
+      "poolDeployer": "0xc89F69Baa3ff17a842AB2DE89E5Fc8a8e2cc7358",
+      "factory": "0x306F06C147f064A010530292A1EB6737c3e378e4",
+      "swapRouter": "0x327Dd3208f0bCF590A66110aCB6e5e6941A4EfA0",
+      "quoter": "0xeA68020D6A9532EeC42D4dB0f92B83580c39b2cA",
+      "quoterV2": null,
+      "customPoolDeployers": null
+    },
+    "defaultPluginModules": [
+      "Dynamic Fee",
+      "TWAP Oracle",
+      "Farming",
+      "Safety Switch"
+    ],
+    "subgraph": "https://gateway.thegraph.com/api/<API_KEY>/subgraphs/id/TpK2N3XYMsPxRBsHH8KshWqxAWjvLtmufct4FwBBTaB"
+  },
+  {
+    "name": "Camelot",
+    "network": "Arbitrum",
+    "algebraVersion": "1.9",
+    "initCodeHash": "0x6c1bebd370ba84753516bc1393c0d0a6c645856da55f5393ac8ab3d6dbc861d3",
+    "deployedAt": "2023-06-14T18:35:59Z",
+    "addresses": {
+      "poolDeployer": "0x6Dd3FB9653B10e806650F107C3B5A0a6fF974F65",
+      "factory": "0x1a3c9B1d2F0529D97f2afC5136Cc23e58f1FD35B",
+      "swapRouter": "0x1F721E2E82F6676FCE4eA07A5958cF098D339e18",
+      "quoter": "0x0Fc73040b26E9bC8514fA028D998E73A254Fa76E",
+      "quoterV2": null,
+      "customPoolDeployers": null
+    },
+    "defaultPluginModules": [
+      "Dynamic Fee",
+      "TWAP Oracle",
+      "Farming",
+      "Safety Switch"
+    ],
+    "subgraph": "https://gateway-arbitrum.network.thegraph.com/api/<API_KEY>/subgraphs/id/3utanEBA9nqMjPnuQP1vMCCys6enSM3EawBpKTVwnUw2"
+  },
+  {
+    "name": "Lynex",
+    "network": "Linea",
+    "algebraVersion": "1.9",
+    "initCodeHash": "0xc65e01e65f37c1ec2735556a24a9c10e4c33b2613ad486dd8209d465524bc3f4",
+    "deployedAt": "2023-08-07T07:51:20Z",
+    "addresses": {
+      "poolDeployer": "0x9A89490F1056A7BC607EC53F93b921fE666A2C48",
+      "factory": "0x622b2c98123D303ae067DB4925CD6282B3A08D0F",
+      "swapRouter": "0x3921e8cb45B17fC029A0a6dE958330ca4e583390",
+      "quoter": "0x851d97Fd7823E44193d227682e32234ef8CaC83e",
+      "quoterV2": "0xcE829655b864E56fc34B783874cf9590053A0640",
+      "customPoolDeployers": null
+    },
+    "defaultPluginModules": [
+      "Dynamic Fee",
+      "TWAP Oracle",
+      "Farming",
+      "Safety Switch"
+    ],
+    "subgraph": "https://gateway.thegraph.com/api/<API_KEY>/subgraphs/id/kp36LsTE4QKaMJUbBLg56gzLfYQF3GzJbcbwbM2qn49"
+  },
+  {
+    "name": "Swapr",
+    "network": "Gnosis",
+    "algebraVersion": "1.9",
+    "initCodeHash": "0xbce37a54eab2fcd71913a0d40723e04238970e7fc1159bfd58ad5b79531697e7",
+    "deployedAt": "2023-09-22T10:27:25Z",
+    "addresses": {
+      "poolDeployer": "0xC1b576AC6Ec749d5Ace1787bF9Ec6340908ddB47",
+      "factory": "0xA0864cCA6E114013AB0e27cbd5B6f4c8947da766",
+      "swapRouter": "0xfFB643E73f280B97809A8b41f7232AB401a04ee1",
+      "quoter": "0xcBaD9FDf0D2814659Eb26f600EFDeAF005Eda0F7",
+      "quoterV2": null,
+      "customPoolDeployers": null
+    },
+    "defaultPluginModules": [
+      "Dynamic Fee",
+      "TWAP Oracle",
+      "Farming",
+      "Safety Switch"
+    ],
+    "subgraph": "https://gateway-arbitrum.network.thegraph.com/api/<API_KEY>/subgraphs/id/AAA1vYjxwFHzbt6qKwLHNcDSASyr1J1xVViDH8gTMFMR"
+  },
+  {
+    "name": "Swapsicle",
+    "network": "Telos",
+    "algebraVersion": "Integral 1.0",
+    "initCodeHash": "0x177d5fbf994f4d130c008797563306f1a168dc689f81b2fa23b4396931014d91",
+    "deployedAt": "2023-09-25T11:13:10Z",
+    "addresses": {
+      "poolDeployer": "0x061e47Ab9f31D293172efb88674782f80eCa88de",
+      "factory": "0xA09BAbf9A48003ae9b9333966a8Bda94d820D0d9",
+      "swapRouter": "0xc96afc666A4195366a46E4ca8C4f10f3C39Ee363",
+      "quoter": "0x067f4bb3696744a79b484Fa137Ee087cebaC5336",
+      "quoterV2": "0x67f1EaC7aBBE542A2f7597b486E0Cd9464D67E37",
+      "customPoolDeployers": null
+    },
+    "defaultPluginModules": [
+      "Dynamic Fee",
+      "TWAP Oracle",
+      "Farming"
+    ],
+    "subgraph": "https://api.telos.0xgraph.xyz/api/public/f59149ee-c99a-41d0-afe4-1c86170a98b0/subgraphs/swapsicle/analytics/prod/gn"
+  },
+  {
+    "name": "Swapsicle",
+    "network": "Mantle",
+    "algebraVersion": "Integral 1.0",
+    "initCodeHash": "0x177d5fbf994f4d130c008797563306f1a168dc689f81b2fa23b4396931014d91",
+    "deployedAt": "2023-09-25T13:09:37Z",
+    "addresses": {
+      "poolDeployer": "0x9dE2dEA5c68898eb4cb2DeaFf357DFB26255a4aa",
+      "factory": "0xC848bc597903B4200b9427a3d7F61e3FF0553913",
+      "swapRouter": "0x431C69C4b58d39B933f42C142C4b3B878Bb28562",
+      "quoter": "0xC29ccA46641B9e6b5F7BacfAa9D48651E8b5a4b4",
+      "quoterV2": "0xBD41FEC7c74444026F8B853b4796F012750fF0Df",
+      "customPoolDeployers": null
+    },
+    "defaultPluginModules": [
+      "Dynamic Fee",
+      "TWAP Oracle",
+      "Farming"
+    ],
+    "subgraph": "https://subgraph-api.mantle.xyz/subgraphs/name/cryptoalgebra/analytics"
+  },
+  {
+    "name": "Hercules",
+    "network": "Metis",
+    "algebraVersion": "1.9",
+    "initCodeHash": "0x6c1bebd370ba84753516bc1393c0d0a6c645856da55f5393ac8ab3d6dbc861d3",
+    "deployedAt": "2023-10-03T11:15:50Z",
+    "addresses": {
+      "poolDeployer": "0x43AA9b2eD25F972fD8D44fDfb77a4a514eAB4d71",
+      "factory": "0xC5BfA92f27dF36d268422EE314a1387bB5ffB06A",
+      "swapRouter": "0xBde5839EC36Db2aC492b79e9E3B75e15FA8A59ec",
+      "quoter": "0xdc2496c72911542a359B9c4d6Fc114c9a392e3D7",
+      "quoterV2": null,
+      "customPoolDeployers": null
+    },
+    "defaultPluginModules": [
+      "Dynamic Fee",
+      "TWAP Oracle",
+      "Farming",
+      "Safety Switch"
+    ],
+    "subgraph": "https://metisapi.0xgraph.xyz/api/public/067888d1-9438-4662-8f3e-4a65bbd440ba/subgraphs/cryptoalgebra/analytics-v2/v0.0.1/gn"
+  },
+  {
+    "name": "QuickSwap",
+    "network": "xLayer",
+    "algebraVersion": "1.9",
+    "initCodeHash": "0xbce37a54eab2fcd71913a0d40723e04238970e7fc1159bfd58ad5b79531697e7",
+    "deployedAt": "2024-04-09T10:10:39Z",
+    "addresses": {
+      "poolDeployer": "0x56c2162254b0E4417288786eE402c2B41d4e181e",
+      "factory": "0xd2480162Aa7F02Ead7BF4C127465446150D58452",
+      "swapRouter": "0x4B9f4d2435Ef65559567e5DbFC1BbB37abC43B57",
+      "quoter": "0x0d500B1d8E8eF31E21C99d1Db9A6444d3ADf1270",
+      "quoterV2": "0x4857Dfd11c712e862eC362cEee29F7974B70EfcD",
+      "customPoolDeployers": null
+    },
+    "defaultPluginModules": [
+      "Dynamic Fee",
+      "TWAP Oracle",
+      "Farming",
+      "Safety Switch"
+    ],
+    "subgraph": "https://api.studio.thegraph.com/query/44554/qs-xlayer-v3/version/latest"
+  },
+  {
+    "name": "Molten",
+    "network": "Core DAO",
+    "algebraVersion": "Integral 1.0",
+    "initCodeHash": "0xf96d2474815c32e070cd63233f06af5413efc5dcb430aee4ff18cc29007c562d",
+    "deployedAt": "2024-07-10T12:09:10Z",
+    "addresses": {
+      "poolDeployer": "0x24196b3f35E1B8313016b9f6641D605dCf48A76a",
+      "factory": "0x74EfE55beA4988e7D92D03EFd8ddB8BF8b7bD597",
+      "swapRouter": "0x832933BA44658C50ae6152039Cd30A6f4C2432b1",
+      "quoter": "0x6DC367969b2D856070dBC56f086890DF1bB70885",
+      "quoterV2": "0x20dA24b5FaC067930Ced329A3457298172510Fe7",
+      "customPoolDeployers": null
+    },
+    "defaultPluginModules": [
+      "Dynamic Fee",
+      "TWAP Oracle",
+      "Farming"
+    ],
+    "subgraph": "https://thegraph.coredao.org/subgraphs/name/glyph/analytics"
+  },
+  {
+    "name": "Swapsicle",
+    "network": "Taiko",
+    "algebraVersion": "Integral 1.0",
+    "initCodeHash": "0xf96d2474815c32e070cd63233f06af5413efc5dcb430aee4ff18cc29007c562d",
+    "deployedAt": "2024-08-29T14:56:35Z",
+    "addresses": {
+      "poolDeployer": "0xb68b27a1c93A52d698EecA5a759E2E4469432C09",
+      "factory": "0xBa90FC740a95A6997306255853959Bb284cb748a",
+      "swapRouter": "0x6e497DbaC6a91CAeF4De3C6432838d25fC377a9e",
+      "quoter": "0x2939E1c0DC976b4adE181CAFDfDC76F39f837F16",
+      "quoterV2": "0x19424CBE5079825984Ba414A7ee34402D69f1FF5",
+      "customPoolDeployers": null
+    },
+    "defaultPluginModules": [
+      "Dynamic Fee",
+      "TWAP Oracle",
+      "Farming"
+    ],
+    "subgraph": "https://api.goldsky.com/api/public/project_clr6mlufzbtuy01vd012wgt5k/subgraphs/swapsicle-analytics-taiko/prod/gn"
+  },
+  {
+    "name": "Thena Integral",
+    "network": "BSC",
+    "algebraVersion": "Integral 1.2",
+    "initCodeHash": "0xb3fc09be5eb433d99b1ec89fd8435aaf5ffea75c1879e19028aa2414a14b3c85",
+    "deployedAt": "2024-11-18T16:11:37Z",
+    "addresses": {
+      "poolDeployer": "0x06852dC9D6E44782Dd02994C368feBc4dC1b8a17",
+      "factory": "0x30055F87716d3DFD0E5198C27024481099fB4A98",
+      "swapRouter": "0xb85Fdbb78a735584592Df49ED7cD061b01A2e6B7",
+      "quoter": "0x6cF8dD678619bDd84f5ea7d487d75970920eE83E",
+      "quoterV2": "0x71af3B059B1dAa81eE65529bca82779EDfC3916d",
+      "customPoolDeployers": null
+    },
+    "defaultPluginModules": [
+      "Dynamic Fee",
+      "TWAP Oracle",
+      "Farming",
+      "Fee Discount"
+    ],
+    "subgraph": "https://gateway.thegraph.com/api/<API_KEY>/subgraphs/id/BoHp9H2rGzVFPiqc56PJ1Gw7EPDaiHMcupsUuksMGp2K"
+  },
+  {
+    "name": "Swapx",
+    "network": "Sonic",
+    "algebraVersion": "Integral 1.0",
+    "initCodeHash": "0xf96d2474815c32e070cd63233f06af5413efc5dcb430aee4ff18cc29007c562d",
+    "deployedAt": "2024-12-24T08:45:15Z",
+    "addresses": {
+      "poolDeployer": "0x885229E48987EA4c68F0aA1bCBff5184198A9188",
+      "factory": "0x8121a3F8c4176E9765deEa0B95FA2BDfD3016794",
+      "swapRouter": "0xE6E9F79e551Dd3FAeF8aBe035896fc65A9eEB26c",
+      "quoter": "0x05270FBbB6db1d8da76bBF70509eFa57971a7Ae5",
+      "quoterV2": "0xd74a9Bd1C98B2CbaB5823107eb2BE9C474bEe09A",
+      "customPoolDeployers": null
+    },
+    "defaultPluginModules": [
+      "Dynamic Fee",
+      "TWAP Oracle",
+      "Farming"
+    ],
+    "subgraph": "https://gateway.thegraph.com/api/<API_KEY>/subgraphs/id/6wy1bFB2XuB31Uk7vq853YGhxwiLLKK7K4PRbRxgAsNC"
+  },
+  {
+    "name": "W-DEX",
+    "network": "Polygon",
+    "algebraVersion": "Integral 1.2",
+    "initCodeHash": "0xb3fc09be5eb433d99b1ec89fd8435aaf5ffea75c1879e19028aa2414a14b3c85",
+    "deployedAt": "2024-12-25T15:14:30Z",
+    "addresses": {
+      "poolDeployer": "0x0b643D3A5903ED89921b85c889797dd9887125Ad",
+      "factory": "0x215fDE4B415B9Ce21DEE6CAcEfc27Aa92441C4AA",
+      "swapRouter": "0x8dcAc06A65bBE5B9b43368B6301598195A2C8c5a",
+      "quoter": "0xf458330A8556B7578efD71Db41551b874FB8C96D",
+      "quoterV2": "0x4947914a8Ac07a21f647409157c6Bafe7bdB5403",
+      "customPoolDeployers": null
+    },
+    "defaultPluginModules": [
+      "Dynamic Fee",
+      "TWAP Oracle",
+      "Farming"
+    ],
+    "subgraph": "https://gateway.thegraph.com/api/<API_KEY>/subgraphs/id/GRjn45pSybSFfpht8CgZdJ2XDGexcVcWEfMgKjwo7WwA"
+  },
+  {
+    "name": "Henjin",
+    "network": "Base",
+    "algebraVersion": "Integral 1.1",
+    "initCodeHash": "0x4b9e4a8044ce5695e06fce9421a63b6f5c3db8a561eebb30ea4c775469e36eaf",
+    "deployedAt": "2025-01-09T09:58:47Z",
+    "addresses": {
+      "poolDeployer": "0x7bA8f4042F2f7C5C160d92Db2a264c3f69a1C959",
+      "factory": "0x4963818c35d5793D771bf8091c750b5A71eD101b",
+      "swapRouter": "0x06aDCB683DB506Db7FB6dD201D393f91EF36B20b",
+      "quoter": "0x5E87c9562D47F1d8ce7AdD4c42Fc1eC69521E367",
+      "quoterV2": "0x6cb3DE9AA2d0c12155F7D95cE08a0b9657E2da70",
+      "customPoolDeployers": null
+    },
+    "defaultPluginModules": [
+      "Dynamic Fee",
+      "TWAP Oracle",
+      "Farming"
+    ],
+    "subgraph": "https://api.goldsky.com/api/public/project_clvwe2yydw1n701uh6yple20i/subgraphs/henjinai-base-info/1.0.3/gn"
+  },
+  {
+    "name": "QuickSwap V4",
+    "network": "Soneium",
+    "algebraVersion": "Integral 1.2",
+    "initCodeHash": "0xb3fc09be5eb433d99b1ec89fd8435aaf5ffea75c1879e19028aa2414a14b3c85",
+    "deployedAt": "2025-01-10T08:31:09Z",
+    "addresses": {
+      "poolDeployer": "0x7B446Bfb3763Ed0892f08893Eb06Dda79aB28CB9",
+      "factory": "0x8Ff309F68F6Caf77a78E9C20d2Af7Ed4bE2D7093",
+      "swapRouter": "0xeba58c20629ddab41e21a3E4E2422E583ebD9719",
+      "quoter": "0x4c5663252bBAB0a3B303a711823aD70a0ec9aE31",
+      "quoterV2": "0x22e5195BcC9b0C87f330FbCE2755B263662578E2",
+      "customPoolDeployers": null
+    },
+    "defaultPluginModules": [
+      "Dynamic Fee",
+      "TWAP Oracle",
+      "Farming",
+      "Safety Switch",
+      "MEVX"
+    ],
+    "subgraph": "https://api.goldsky.com/api/public/project_clo2p14by0j082owzfjn47bag/subgraphs/quickswap-v4-soneium/prod/gn"
+  },
+  {
+    "name": "Treble",
+    "network": "Base",
+    "algebraVersion": "Integral 1.2",
+    "initCodeHash": "0xb3fc09be5eb433d99b1ec89fd8435aaf5ffea75c1879e19028aa2414a14b3c85",
+    "deployedAt": "2025-01-16T11:21:23Z",
+    "addresses": {
+      "poolDeployer": "0x19652b0d7ccddD35E9CC4aCF418556C3Dd0fd31f",
+      "factory": "0xAC900f12fB25d514e3ccFE8572B153A9991cA4e7",
+      "swapRouter": "0x347539D82A14C0A3a89769f1024774A545a151ac",
+      "quoter": "0x22FA931A5C68dD802EE31e95E90e13F26baE3263",
+      "quoterV2": "0x1eeF51c6bc1bDf6dCF20193C76C3B9254Dc409Fe",
+      "customPoolDeployers": null
+    },
+    "defaultPluginModules": [
+      "Dynamic Fee",
+      "TWAP Oracle",
+      "Farming"
+    ],
+    "subgraph": "https://gateway.thegraph.com/api/<API_KEY>/subgraphs/id/8rV9EcKW8J8u6rt7t9vdCf2gCieiaEM1TiKWYxVTxa4i"
+  },
+  {
+    "name": "Thirdfy",
+    "network": "Base",
+    "algebraVersion": "Integral 1.2",
+    "initCodeHash": "0xb3fc09be5eb433d99b1ec89fd8435aaf5ffea75c1879e19028aa2414a14b3c85",
+    "deployedAt": "2025-03-07T11:19:17Z",
+    "addresses": {
+      "poolDeployer": "0x1a10A28A0Ee400B64057e3edFA778BB4b71D5e32",
+      "factory": "0xEFCB993e113ea8197C17c6f4959495929Be0B68e",
+      "swapRouter": "0xf84a0BdD18E3b24e0DCbf516ADcC960d09a3a5A0",
+      "quoter": "0x584741504159b0F8B2fD38932808d34a9E0604D1",
+      "quoterV2": "0x560C6c7d89e40c8900AB41cd6dB03CAd2f614902",
+      "customPoolDeployers": null
+    },
+    "defaultPluginModules": [
+      "Dynamic Fee",
+      "TWAP Oracle",
+      "Farming"
+    ],
+    "subgraph": "https://gateway.thegraph.com/api/<API_KEY>/subgraphs/id/HoaAeRNtfrL7h7CMKs7UQprDhQdo7DHsAe6TaeQD6Wh8"
+  },
+  {
+    "name": "QuickSwap V4",
+    "network": "Base",
+    "algebraVersion": "Integral 1.2.1",
+    "initCodeHash": "0xa18736c3ee97fe3c96c9428c0cc2a9116facec18e84f95f9da30543f8238a782",
+    "deployedAt": "2025-05-26T12:36:33Z",
+    "addresses": {
+      "poolDeployer": "0xE08026Fd8537d67C501199610c42D08bB34eAa75",
+      "factory": "0xC5396866754799B9720125B104AE01d935Ab9C7b",
+      "swapRouter": "0xe6c9bb24ddB4aE5c6632dbE0DE14e3E474c6Cb04",
+      "quoter": "0xA8a1dA1279ea63535c7B3BE8D20241483BC61009",
+      "quoterV2": "0x23E0583a3a000d567bB3848115065c1890D87fb5",
+      "customPoolDeployers": null
+    },
+    "defaultPluginModules": [
+      "Dynamic Fee",
+      "TWAP Oracle",
+      "Farming",
+      "Safety Switch",
+      "MEVX"
+    ],
+    "subgraph": "https://gateway.thegraph.com/api/<API_KEY>/subgraphs/id/BvoKww83s33xPS3NjKqNkfjAzPpALk7KWvaYMbH247db"
+  },
+  {
+    "name": "Hydrex",
+    "network": "Base",
+    "algebraVersion": "Integral 1.2.1",
+    "initCodeHash": "0xa18736c3ee97fe3c96c9428c0cc2a9116facec18e84f95f9da30543f8238a782",
+    "deployedAt": "2025-06-16T15:21:13Z",
+    "addresses": {
+      "poolDeployer": "0x1595A5D101d69D2a2bAB2976839cC8eeEb13Ab94",
+      "factory": "0x36077D39cdC65E1e3FB65810430E5b2c4D5fA29E",
+      "swapRouter": "0x6f4bE24d7dC93b6ffcBAb3Fd0747c5817Cea3F9e",
+      "quoter": "0x85dD131EeC48416A3aFFB098140d2bf94c1934ee",
+      "quoterV2": "0x08b46265643a5389529D6f6616FA4a0d66F13Fdb",
+      "customPoolDeployers": null
+    },
+    "defaultPluginModules": [
+      "Dynamic Fee",
+      "TWAP Oracle",
+      "Farming",
+      "Safety Switch",
+      "Sliding Fee"
+    ],
+    "subgraph": "https://analytics-subgraph.hydrex.fi/"
+  },
+  {
+    "name": "Blackhole",
+    "network": "Avalanche",
+    "algebraVersion": "Integral 1.2.2",
+    "initCodeHash": "0xeaa3eea3233916c82fe1281a51bd9cde844b7c4673c0714ca0028a57f5634752",
+    "deployedAt": "2025-07-04T08:58:23Z",
+    "addresses": {
+      "poolDeployer": "0x9B2441037E286d5Bf9456a3BE7b5273fe28DbA1e",
+      "factory": "0x512eb749541B7cf294be882D636218c84a5e9E5F",
+      "swapRouter": "0xaBfc48e8BED7b26762745f3139555F320119709d",
+      "quoter": "0x7A88C46740fDFE446DD6Ad97cc0A94716848D214",
+      "quoterV2": "0x3e182bcf14Be6142b9217847ec1112e3c39Eb689",
+      "customPoolDeployers": [
+        "0x0AFf494476Dc74CF7BB5Dd005c2B1fE7Be76efA2",
+        "0x43c4b7BD4C173992C6711c631859A2EAC84BF8Db",
+        "0x58b05074D52D1a84D8FfDAddA3c1b652e8C56994",
+        "0x5D433A94A4a2aA8f9AA34D8D15692Dc2E9960584",
+        "0xDcFccf2e8c4EfBba9127B80eAc76c5A122125d29",
+        "0xf9221dE143A0E57c324bF2a0f281e605e845D767"
+      ]
+    },
+    "defaultPluginModules": [
+      "Dynamic Fee",
+      "TWAP Oracle",
+      "Farming",
+      "Safety Switch",
+      "Fee Discount",
+      "Reflex"
+    ],
+    "subgraph": "https://api.goldsky.com/api/public/project_cm8gyxv0x02qv01uphvy69ey6/subgraphs/poap-subgraph-core/avax-main/gn"
+  },
+  {
+    "name": "KittenSwap",
+    "network": "Hyperliquid",
+    "algebraVersion": "Integral 1.2.2",
+    "initCodeHash": "0x62441ebe4e4315cf3d49d5957f94d66b253dbabe7006f34ad7f70947e60bf15c",
+    "deployedAt": "2025-08-13T13:50:00Z",
+    "addresses": {
+      "poolDeployer": "0x88813b47D2687ceA50DBfd644EeFE17294E10303",
+      "factory": "0x5f95E92c338e6453111Fc55ee66D4AafccE661A7",
+      "swapRouter": "0x4e73E421480a7E0C24fB3c11019254edE194f736",
+      "quoter": "0x3aA96eDb755C44F3E50C5408a36abb52f28326Ba",
+      "quoterV2": "0xc58874216AFe47779ADED27B8AAd77E8Bd6eBEBb",
+      "customPoolDeployers": null
+    },
+    "defaultPluginModules": [
+      "Dynamic Fee",
+      "TWAP Oracle",
+      "Farming"
+    ],
+    "subgraph": "https://api.goldsky.com/api/public/project_cmcxkn8h7pwwc01x30a5e6t39/subgraphs/cl-analytics-prod/v1.0.2/gn"
+  },
+  {
+    "name": "Rooster",
+    "network": "Plume",
+    "algebraVersion": "Integral 1.2.2",
+    "initCodeHash": "0x62441ebe4e4315cf3d49d5957f94d66b253dbabe7006f34ad7f70947e60bf15c",
+    "deployedAt": "2025-08-16T10:07:42Z",
+    "addresses": {
+      "poolDeployer": "0x833bb6c7C61E7FbAF56E1Ff283245966e1036d47",
+      "factory": "0x1eB9822d5176C88B1d4eec353fa956C896D77Df9",
+      "swapRouter": "0xa7620c9aC50F64C1B73F8601EB1Bfa4e0cf0C617",
+      "quoter": "0x00CA9d7420f7a3b72dcdc131F98F9d75b4fA3c46",
+      "quoterV2": "0x08879abE3Abfef8796969438178ED879e044a3d9",
+      "customPoolDeployers": [
+        "0x21f5125D8E89591F5D77E120e13E9693C0a43Cf2"
+      ]
+    },
+    "defaultPluginModules": [
+      "Dynamic Fee",
+      "TWAP Oracle",
+      "Farming",
+      "Limit Order"
+    ],
+    "subgraph": "https://api.goldsky.com/api/public/project_cmeix03obfpwk012m74ysbe8w/subgraphs/analytics/latest/gn"
+  },
+  {
+    "name": "Camelot AMMv4",
+    "network": "Arbitrum",
+    "algebraVersion": "Integral 1.2.1",
+    "initCodeHash": "0xa18736c3ee97fe3c96c9428c0cc2a9116facec18e84f95f9da30543f8238a782",
+    "deployedAt": "2025-10-21T10:16:13Z",
+    "addresses": {
+      "poolDeployer": "0x799d2b523B515F466cc0F53512C64e91b75d23ba",
+      "factory": "0xBefC4b405041c5833f53412fF997ed2f697a2f37",
+      "swapRouter": "0x4ee15342d6Deb297c3A2aA7CFFd451f788675F53",
+      "quoter": "0xFe24b2cDfF01B644995bc248bA8497467d688F7B",
+      "quoterV2": "0x84060ea04Ce8A37F3675C53003DB8CBf91dA0bDf",
+      "customPoolDeployers": null
+    },
+    "defaultPluginModules": [
+      "Dynamic Fee",
+      "TWAP Oracle",
+      "Safety Switch",
+      "Sliding Fee"
+    ],
+    "subgraph": "https://gateway.thegraph.com/api/<API_KEY>/subgraphs/id/CpFwPhB7ZBdv4MAEMqhstY36sDnTyXPbMsbMnjViBHNZ"
+  },
+  {
+    "name": "Nest",
+    "network": "Hyperliquid",
+    "algebraVersion": "Integral 1.0",
+    "initCodeHash": "0xe4894f29e2491e531db85584561de8b8869774d41313c860cf4089d80a51d8a4",
+    "deployedAt": "2025-10-30T15:13:00Z",
+    "addresses": {
+      "poolDeployer": "0x3842CE04380B8655A3A47Ed87eA0D311ADCa161F",
+      "factory": "0xF77Bd082c627aA54591cF2f2EaA811fd1AB3b1F3",
+      "swapRouter": "0xaA26B8e5Cadd04430c32787eCC3AA325e99681e9",
+      "quoter": "0x89C3aB4F5342498e9EdAC5C43C07e9Bd9AE4DB78",
+      "quoterV2": "0xBea20609A4772311c5b81F814Cd4f9ECaEF5DFAd",
+      "customPoolDeployers": null
+    },
+    "defaultPluginModules": [
+      "Dynamic Fee",
+      "TWAP Oracle",
+      "Farming"
+    ],
+    "subgraph": "https://api.goldsky.com/api/public/project_cmfl7yikdo9zw01x014ly6v6b/subgraphs/hypenet-nest-algebra/1.0.0/gn"
+  },
+  {
+    "name": "Cypher",
+    "network": "Ethereum",
+    "algebraVersion": "Integral 1.2.1",
+    "initCodeHash": "0xa18736c3ee97fe3c96c9428c0cc2a9116facec18e84f95f9da30543f8238a782",
+    "deployedAt": "2025-11-06T11:34:47Z",
+    "addresses": {
+      "poolDeployer": "0x42ac1bEf3f25C29bbE5e06eF5DF3D00eAd7cf20F",
+      "factory": "0xfb8Ed3485EfA29a0e4bed93351dD51B59fC4b0f0",
+      "swapRouter": "0x20C5893f69F635f55b0367C519F3f95e59c0b0Ab",
+      "quoter": "0x02f22D58d161d1C291ABfe88764d84120f20F723",
+      "quoterV2": "0xeae871C4a8dD267146558C362c86805FB7e3Fd2F",
+      "customPoolDeployers": [
+        "0x0E67F4c6E148E79B84a16579009c3BC0d8579a34",
+        "0x1b63929f0A4f0d01C2d9375B0090A3Af6c4e6eC9",
+        "0x2080CE743b1b731E8228FEcd0B0C15c24e8ca631",
+        "0x214Fcdd0b59374172D3e5D9A10D6fd8c44f67146",
+        "0x2D9845B2Eb3A3142417CA305c5ce57327dbcB814",
+        "0x4203098c4cf3551D1bB38eE9aE2f4a48313c4203",
+        "0x42e84C7A052bCB6422e629982f1eb335407dD978",
+        "0x478Dc624b9CFB68eD1Cea0E7B51A6279905F7FB3",
+        "0x66223882A6Cf308f6e63266a7a05454db0D81Bfe",
+        "0x6fB590394e9a1A899836E82e0f14698a0FDebe80",
+        "0x70dA58Cf581193639255e0952a9c2A40e827846e",
+        "0x7BAb834C3d2A10dF06D51839e3e19Da046B52629",
+        "0x867d28D847be9b2Cc69F65FC0f764E53202992Ac",
+        "0xA37fB863c78bbA299661f4f00ec53F767d7bD92C",
+        "0xB0755A85503a254BE46eB40Fe5B1E4Bb315c6A69",
+        "0xB9783D9Bd7022b1fCa458518dC0e10646720AcF0",
+        "0xbb7792aEcA7A9195C45A571F2044E917770F99B5",
+        "0xc1F5a7F825fdc8a3cc5B19cC0ea62Ab448Cc0C18",
+        "0xc54e39f6602f825B87cBD34C4F044aD5c4249827",
+        "0xccD3CF24279bbD0b12ab2bf3f6f73fdee1f08270",
+        "0xe6A1F298C72Be7Fc3cAe7BC28ff633Ad1428c634",
+        "0xebc742b6e9C63AD908675d4D25982BcebaA036B9",
+        "0xf0f851430cB23De0Eeee0BafE02a85c8014d07Cf",
+        "0xfD5C15037c90Cbd5286A5FC8e44f50BA444DDFd0"
+      ]
+    },
+    "defaultPluginModules": [
+      "Dynamic Fee",
+      "TWAP Oracle",
+      "Safety Switch",
+      "Sliding Fee"
+    ],
+    "subgraph": "https://gateway.thegraph.com/api/<API_KEY>/subgraphs/id/8knsFRJjoEtsRECVSdxhfbvidipCMdBjXx1hQmMRujHx"
+  },
+  {
+    "name": "Atlantis",
+    "network": "Monad",
+    "algebraVersion": "Integral 1.2.2",
+    "initCodeHash": "0x62441ebe4e4315cf3d49d5957f94d66b253dbabe7006f34ad7f70947e60bf15c",
+    "deployedAt": "2025-11-14T10:04:07Z",
+    "addresses": {
+      "poolDeployer": "0xd7cB0E0692f2D55A17bA81c1fE5501D66774fC4A",
+      "factory": "0x10253594A832f967994b44f33411940533302ACb",
+      "swapRouter": "0x3012E9049d05B4B5369D690114D5A5861EbB85cb",
+      "quoter": "0x03f8B4b140249Dc7B2503C928E7258CCe1d91F1A",
+      "quoterV2": "0xa77aD9f635a3FB3bCCC5E6d1A87cB269746Aba17",
+      "customPoolDeployers": null
+    },
+    "defaultPluginModules": [
+      "Dynamic Fee",
+      "TWAP Oracle",
+      "Farming",
+      "Safety Switch",
+      "Limit Order"
+    ],
+    "subgraph": "https://api.goldsky.com/api/public/project_cm7el13de8iu101vb81pj6zv5/subgraphs/analytics/v1.0.0/gn"
+  },
+  {
+    "name": "Satsuma",
+    "network": "Citrea",
+    "algebraVersion": "Integral 1.2.2",
+    "initCodeHash": "0x62441ebe4e4315cf3d49d5957f94d66b253dbabe7006f34ad7f70947e60bf15c",
+    "deployedAt": "2026-01-16T14:25:11Z",
+    "addresses": {
+      "poolDeployer": "0xd7cB0E0692f2D55A17bA81c1fE5501D66774fC4A",
+      "factory": "0x10253594A832f967994b44f33411940533302ACb",
+      "swapRouter": "0x3012E9049d05B4B5369D690114D5A5861EbB85cb",
+      "quoter": "0x03f8B4b140249Dc7B2503C928E7258CCe1d91F1A",
+      "quoterV2": "0xa77aD9f635a3FB3bCCC5E6d1A87cB269746Aba17",
+      "customPoolDeployers": null
+    },
+    "defaultPluginModules": [
+      "Dynamic Fee",
+      "TWAP Oracle",
+      "Farming",
+      "Safety Switch",
+      "Reflex",
+      "Fee Discount"
+    ],
+    "subgraph": null
+  },
+  {
+    "name": "SparkDex",
+    "network": "Flare",
+    "algebraVersion": "Integral 1.2.2",
+    "initCodeHash": "0x28ca930dce4183e0e1f76abe6e52699579ae7beaeab98fac2b94e33c213f7d4a",
+    "deployedAt": "2026-01-26T14:19:08Z",
+    "addresses": {
+      "poolDeployer": "0x59a662Ed724F19AD019307126CbEBdcF4b57d6B1",
+      "factory": "0x805488DaA81c1b9e7C5cE3f1DCeA28F21448EC6A",
+      "swapRouter": "0x69D57B9D705eaD73a5d2f2476C30c55bD755cc2F",
+      "quoter": "0xD637cbc214Bc3dD354aBb309f4fE717ffdD0B28C",
+      "quoterV2": "0x6AD6A4f233F1E33613e996CCc17409B93fF8bf5f",
+      "customPoolDeployers": [
+        "0x76Cf62B93C870b80d2d3491d61A36A34339F3ff4",
+        "0x89C5CA927aA9f91f4CF672C0e2D2cc69bE4B8A77",
+        "0x9AebDeed7b0F7EE75CC7de4010ffb2BFa2689BEE",
+        "0xbe2e4c43C3B811B1Df78b138e9a73755423f1A96",
+        "0xDCB7F7eb02b12c8017e5175e10aF3917c5D6EFCD"
+      ]
+    },
+    "defaultPluginModules": [
+      "Dynamic Fee",
+      "TWAP Oracle",
+      "Farming",
+      "Safety Switch"
+    ],
+    "subgraph": "https://api.goldsky.com/api/public/project_cm1tgcbwdqg8b01un9jf4a64o/subgraphs/sparkdex-v4/latest/gn"
+  },
+  {
+    "name": "Supernova",
+    "network": "Ethereum",
+    "algebraVersion": "Integral 1.2.2",
+    "initCodeHash": "0xeaa3eea3233916c82fe1281a51bd9cde844b7c4673c0714ca0028a57f5634752",
+    "deployedAt": "2026-02-05T11:47:23Z",
+    "addresses": {
+      "poolDeployer": "0x45bC0f9855A626743d57D37D989F3B9462dEbA45",
+      "factory": "0x44B7fBd4D87149eFa5347c451E74B9FD18E89c55",
+      "swapRouter": "0x72D63A5B080e1B89cC93F9B9F50cbfA5e291c8ac",
+      "quoter": "0xF9439CD803dcB11FA574bCC8421207f89B529E41",
+      "quoterV2": "0x8217550d36823b1194b58562dAc55d7FE8EFB727",
+      "customPoolDeployers": [
+        "0xC815B4E0aBAe3155F8f4F9E404f17c9Fa6928eB8",
+        "0x1C798614ef4C6A8F8a1aaB25785714933E59E963",
+        "0x44Acd9579650D300EbBEAc2E483b97FdCACdDDC0",
+        "0xD7B7CC843331Cbdc857d5E7615d320B8B4AC090e",
+        "0x42F5Ecd6497d42E093dE05BEC73E33CeB82493Da"
+      ]
+    },
+    "defaultPluginModules": [
+      "Dynamic Fee",
+      "TWAP Oracle",
+      "Farming",
+      "Safety Switch",
+      "Fee Discount",
+      "Reflex"
+    ],
+    "subgraph": "https://api.goldsky.com/api/public/project_cm8gyxv0x02qv01uphvy69ey6/subgraphs/core/algebrasnmainnet/gn"
+  },
+  {
+    "name": "QuickSwap V4",
+    "network": "Polygon",
+    "algebraVersion": "Integral 1.2.2",
+    "initCodeHash": "0x62441ebe4e4315cf3d49d5957f94d66b253dbabe7006f34ad7f70947e60bf15c",
+    "deployedAt": "2026-04-16T10:00:52Z",
+    "addresses": {
+      "poolDeployer": "0x96B31b1d17dee49e70B950dE33FFF83728f5c181",
+      "factory": "0x134c1dBE4860A9cAaf89002574fFe814772D9904",
+      "swapRouter": "0x96FeF39089380F4319e8eF01aA8338615C36f1BB",
+      "quoter": "0x4666599D48E8C72B91a73f9aDE04eda17C5FDBa7",
+      "quoterV2": "0xa062c2754864F67a259b346D0D7567b2ed406e6E",
+      "customPoolDeployers": null
+    },
+    "defaultPluginModules": [
+      "Dynamic Fee",
+      "TWAP Oracle",
+      "Farming",
+      "Safety Switch",
+      "MEVX"
+    ],
+    "subgraph": "https://gateway.thegraph.com/api/<API_KEY>/subgraphs/id/5JUgNJk47FJRjKRzhZ8JtBpWQA4GyRFzNQFCKNpxkvCM"
+  },
+  {
+    "name": "Theorem",
+    "network": "Ethereum",
+    "algebraVersion": "Integral 1.2.3",
+    "initCodeHash": "0x62441ebe4e4315cf3d49d5957f94d66b253dbabe7006f34ad7f70947e60bf15c",
+    "deployedAt": "2026-04-20T23:32:59Z",
+    "addresses": {
+      "poolDeployer": "0xFe3BEcd788320465ab649015F34F7771220A88b2",
+      "factory": "0xd265f57c36AC60d3F7931eC5c7396966F0C246A7",
+      "swapRouter": "0x50FCbF85d23aF7C91f94842FeCd83d16665d27bA",
+      "quoter": "0x69D57B9D705eaD73a5d2f2476C30c55bD755cc2F",
+      "quoterV2": "0xB4F9b6b019E75CBe51af4425b2Fc12797e2Ee2a1",
+      "customPoolDeployers": null
+    },
+    "defaultPluginModules": [
+      "Dynamic Fee",
+      "TWAP Oracle",
+      "Farming",
+      "Safety Switch",
+      "Limit Order"
+    ],
+    "subgraph": "https://api.goldsky.com/api/public/project_cm2cd1yfmmrav01u9b02f69vj/subgraphs/eth-analytics/latest/gn"
+  },
+  {
+    "name": "Sheriff",
+    "network": "Robinhood",
+    "algebraVersion": "Integral 1.2.2",
+    "initCodeHash": "0x62441ebe4e4315cf3d49d5957f94d66b253dbabe7006f34ad7f70947e60bf15c",
+    "deployedAt": "2026-07-03T22:58:24Z",
+    "addresses": {
+      "poolDeployer": "0x9ac30D72168a4498aE5C80226F4d3C86278e8f80",
+      "factory": "0x21Fd9aB06cc927E66013e89b045c26b3eDE7bB20",
+      "swapRouter": "0xCb0615a1478838DeA20E57447309be97f45DcA0f",
+      "quoter": "0xeEA5857350f1f3dD441412F7Be5651d0A6565C38",
+      "quoterV2": "0x5D41429545517317A46B1FA90012423469Debba6",
+      "customPoolDeployers": null
+    },
+    "defaultPluginModules": [
+      "Dynamic Fee",
+      "TWAP Oracle",
+      "Safety Switch",
+      "Sliding Fee"
+    ],
+    "subgraph": "https://api.goldsky.com/api/public/project_cmhfvhwp1000mqkp2g91h5ej1/subgraphs/sheriff-ammv4/prod/gn"
+  },
+  {
+    "name": "BrownFi",
+    "network": "Hemi",
+    "algebraVersion": "Integral 1.2.2",
+    "initCodeHash": "0x62441ebe4e4315cf3d49d5957f94d66b253dbabe7006f34ad7f70947e60bf15c",
+    "deployedAt": "2026-07-22T11:24:35Z",
+    "addresses": {
+      "poolDeployer": "0xd7cB0E0692f2D55A17bA81c1fE5501D66774fC4A",
+      "factory": "0x10253594A832f967994b44f33411940533302ACb",
+      "swapRouter": "0x03f8B4b140249Dc7B2503C928E7258CCe1d91F1A",
+      "quoter": "0x15fCbF9bC0797567053A8265b7E6f4eC43EA7327",
+      "quoterV2": "0x13fcE0acbe6Fb11641ab753212550574CaD31415",
+      "customPoolDeployers": null
+    },
+    "defaultPluginModules": [
+      "Dynamic Fee",
+      "TWAP Oracle",
+      "Farming",
+      "Safety Switch",
+      "Limit Order"
+    ],
+    "subgraph": "https://gateway.thegraph.com/api/<API_KEY>/subgraphs/id/D1UwhrB45geUZTNQ2QwrXwGEhk69iBESApJJzz378ZeS"
+  },
+  {
+    "name": "Alandale",
+    "network": "Robinhood",
+    "algebraVersion": "Integral 1.0",
+    "initCodeHash": "0xe4894f29e2491e531db85584561de8b8869774d41313c860cf4089d80a51d8a4",
+    "deployedAt": "2026-08-04T20:36:27Z",
+    "addresses": {
+      "poolDeployer": "0x2FAdF533d9A098310007978730554F842547FC5F",
+      "factory": "0x16494A80E08Bcb9285D87b67149d7b01774D82F8",
+      "swapRouter": "0x8971d5A8F950F021e97583855925B021bfaE2b35",
+      "quoter": "0x4d6685147D7b118Eac7C2616897c21f13F4e60Cc",
+      "quoterV2": "0x58b90bA087fAa948128F84cFCfCBfB04639e0FE1",
+      "customPoolDeployers": null
+    },
+    "defaultPluginModules": [
+      "Dynamic Fee",
+      "TWAP Oracle",
+      "Farming"
+    ],
+    "subgraph": "https://api.goldsky.com/api/public/project_cms6oy9216bwr01wahoyxhk79/subgraphs/alandale-cl-mainnet/1.1.0/gn"
+  },
+  {
+    "name": "Morpheus",
+    "network": "Robinhood",
+    "algebraVersion": "Integral 1.2.3",
+    "initCodeHash": "0x62441ebe4e4315cf3d49d5957f94d66b253dbabe7006f34ad7f70947e60bf15c",
+    "deployedAt": "2026-08-13T11:56:11Z",
+    "addresses": {
+      "poolDeployer": "0xd7cB0E0692f2D55A17bA81c1fE5501D66774fC4A",
+      "factory": "0x10253594A832f967994b44f33411940533302ACb",
+      "swapRouter": "0x03f8B4b140249Dc7B2503C928E7258CCe1d91F1A",
+      "quoter": "0x15fCbF9bC0797567053A8265b7E6f4eC43EA7327",
+      "quoterV2": "0x13fcE0acbe6Fb11641ab753212550574CaD31415",
+      "customPoolDeployers": null
+    },
+    "defaultPluginModules": [
+      "Dynamic Fee",
+      "TWAP Oracle",
+      "Farming",
+      "Safety Switch",
+      "Limit Order",
+      "Fee Discount"
+    ],
+    "subgraph": "https://api.goldsky.com/api/public/project_cm8pwdzcow9bu01xm6gdhatu4/subgraphs/analytics/v1.0.0/gn"
+  },
+  {
+    "name": "KittenSwap",
+    "network": "Robinhood",
+    "algebraVersion": "Integral 1.2.3",
+    "initCodeHash": "0x62441ebe4e4315cf3d49d5957f94d66b253dbabe7006f34ad7f70947e60bf15c",
+    "deployedAt": "2026-09-04T09:35:21Z",
+    "addresses": {
+      "poolDeployer": "0x45362763166CfED6174d312Fa1449EA1FC37988a",
+      "factory": "0xf03875b5Ec5eAc83cab83A6c2ab17844304AA7a0",
+      "swapRouter": "0x7064C7Bb85979f008212877c4CE41285ddf5374C",
+      "quoter": "0x1C4cbb62e18CF9C137c5D85096b5bC7819082691",
+      "quoterV2": "0xC45E0e18A82670A6Dd1D19b5D6CC7a4314B3E07d",
+      "customPoolDeployers": null
+    },
+    "defaultPluginModules": [
+      "Dynamic Fee",
+      "TWAP Oracle",
+      "Farming",
+      "Safety Switch"
+    ],
+    "subgraph": "https://api.goldsky.com/api/public/project_cmtligog3luwl01y36sh55iex/subgraphs/analytics/v1.0.0/gn"
+  },
+  {
+    "name": "Nami",
+    "network": "Base",
+    "algebraVersion": "Integral 1.2.3",
+    "initCodeHash": "0x62441ebe4e4315cf3d49d5957f94d66b253dbabe7006f34ad7f70947e60bf15c",
+    "deployedAt": "2026-09-13T00:40:45Z",
+    "addresses": {
+      "poolDeployer": "0x79Ea2E90590089bbD13A0C6B5593D71C9E6f78ad",
+      "factory": "0xf4502A98A15e82D66d28D2381E2F3A407ea45b83",
+      "swapRouter": "0xDB5F3B86f2CE75a8b2aD0120C01193CaDA30F4c8",
+      "quoter": "0x5Ed0C723cd5680F0f6a4c8f334876E9cD92F3Bcb",
+      "quoterV2": "0x262E2B7a85979B438991Afb7086eFA48e5bd5bD0",
+      "customPoolDeployers": null
+    },
+    "defaultPluginModules": [
+      "Dynamic Fee",
+      "TWAP Oracle",
+      "Farming",
+      "MEVX",
+      "Fee Override"
+    ],
+    "subgraph": null
+  },
+  {
+    "name": "Nami",
+    "network": "Ethereum",
+    "algebraVersion": "Integral 1.2.3",
+    "initCodeHash": "0x62441ebe4e4315cf3d49d5957f94d66b253dbabe7006f34ad7f70947e60bf15c",
+    "deployedAt": "2026-09-13T00:56:11Z",
+    "addresses": {
+      "poolDeployer": "0x86641A77A1172c3CE65bCE52aE91BDADEf0f74c2",
+      "factory": "0xD1Bf4A24DC17Da21410a7b047471E191eA538d43",
+      "swapRouter": "0xD50c67eA041eDeDBEF203F8A92B0E71dA2d72245",
+      "quoter": "0x8c9f3B1f8a82253A58C5013483cEB91728c3A909",
+      "quoterV2": "0x02Faf3d4372869E41C249c53C674660cF65cfe58",
+      "customPoolDeployers": null
+    },
+    "defaultPluginModules": [
+      "Dynamic Fee",
+      "TWAP Oracle",
+      "Farming",
+      "MEVX",
+      "Fee Override"
+    ],
+    "subgraph": null
+  },
+  {
+    "name": "Nami",
+    "network": "Robinhood",
+    "algebraVersion": "Integral 1.2.3",
+    "initCodeHash": "0x62441ebe4e4315cf3d49d5957f94d66b253dbabe7006f34ad7f70947e60bf15c",
+    "deployedAt": "2026-09-13T01:08:24Z",
+    "addresses": {
+      "poolDeployer": "0xC75fbF81cc29d71589bE9D3c70E6a4eDC41Ac6BC",
+      "factory": "0xDeDB80903df19f9dB9b393eb66E07511CB9ABdA2",
+      "swapRouter": "0x77CCb6e518e86C0d6cebE8C34Cb392267213E6bA",
+      "quoter": "0xb6167Dea933239D42553EE0fba1dF59Da096706d",
+      "quoterV2": "0x872Bf9b51BA274e60902cC4Cd60dBf355CfFa19d",
+      "customPoolDeployers": null
+    },
+    "defaultPluginModules": [
+      "Dynamic Fee",
+      "TWAP Oracle",
+      "Farming",
+      "MEVX",
+      "Fee Override"
+    ],
+    "subgraph": null
+  }
+]

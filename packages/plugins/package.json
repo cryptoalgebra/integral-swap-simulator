@@ -1,0 +1,69 @@
+{
+  "name": "@cryptoalgebra/integral-quoter-plugins",
+  "version": "0.1.0",
+  "description": "Off-chain models of Algebra Integral plugins for @cryptoalgebra/integral-quoter",
+  "license": "GPL-2.0-or-later",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./volatility-oracle": {
+      "types": "./dist/volatility-oracle/index.d.ts",
+      "import": "./dist/volatility-oracle/index.js",
+      "require": "./dist/volatility-oracle/index.cjs"
+    },
+    "./dynamic-fee": {
+      "types": "./dist/dynamic-fee/index.d.ts",
+      "import": "./dist/dynamic-fee/index.js",
+      "require": "./dist/dynamic-fee/index.cjs"
+    },
+    "./safety-switch": {
+      "types": "./dist/safety-switch/index.d.ts",
+      "import": "./dist/safety-switch/index.js",
+      "require": "./dist/safety-switch/index.cjs"
+    },
+    "./default-plugin": {
+      "types": "./dist/default-plugin/index.d.ts",
+      "import": "./dist/default-plugin/index.js",
+      "require": "./dist/default-plugin/index.cjs"
+    },
+    "./sliding-fee": {
+      "types": "./dist/sliding-fee/index.d.ts",
+      "import": "./dist/sliding-fee/index.js",
+      "require": "./dist/sliding-fee/index.cjs"
+    },
+    "./base-plugin-v2": {
+      "types": "./dist/base-plugin-v2/index.d.ts",
+      "import": "./dist/base-plugin-v2/index.js",
+      "require": "./dist/base-plugin-v2/index.cjs"
+    },
+    "./adaptive-sliding": {
+      "types": "./dist/adaptive-sliding/index.d.ts",
+      "import": "./dist/adaptive-sliding/index.js",
+      "require": "./dist/adaptive-sliding/index.cjs"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@cryptoalgebra/integral-quoter": "workspace:^"
+  },
+  "devDependencies": {
+    "tsup": "^8.5.0",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.4"
+  }
+}
